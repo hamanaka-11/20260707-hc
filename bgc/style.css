@@ -1,0 +1,20 @@
+@charset "utf-8";
+
+h1{
+    background-color: darkblue;
+    color: aliceblue;
+}
+
+h1 span{
+    background-color: red;
+}
+.bg-lightgray {
+    background-color: #f0f0f0f0;
+    color:black;
+}
+.bg-yellow{
+    background-color: yellow;
+}
+.bg-transport{
+    background-color: rgba(0,128,255,2);
+}
